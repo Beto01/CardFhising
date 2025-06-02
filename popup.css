@@ -1,0 +1,57 @@
+/* Estilos para el pop-up */
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+}
+.popup-content {
+    background-color: #f4f4f4;
+    margin: 15% auto;
+    padding: 20px;    
+    border: 1px solid #888;
+    width: 50%;
+    max-width: 500px;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+.popup-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+.popup-close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+}
+.popup-close:hover,
+.popup-close:focus {
+    color: #000;
+    text-decoration: none;
+}
+.responsive-image {
+    max-height: 400px; /* Puedes ajustar este valor máximo según tus necesidades */
+    width: auto; /* Mantiene la proporción de la imagen */
+    height: auto;
+}
+.centered-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

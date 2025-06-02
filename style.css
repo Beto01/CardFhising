@@ -1,0 +1,255 @@
+body {
+    font-family: sans-serif;
+    margin: 0px;
+    background-color: #f4f4f4;
+}
+
+.product-container {
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 50px;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    gap: 30px; /* Espacio entre columnas */
+}
+
+/* Columna Izquierda */
+.image-gallery {
+    flex: 1; /* Ocupa la mitad del espacio */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra las miniaturas si no ocupan todo el ancho */
+}
+/* Añade estas reglas a tu archivo style.css */
+
+/* Estilos para la imagen única que reemplaza la galería */
+.single-product-image-display {
+    flex: 1; /* Hace que la imagen ocupe el espacio disponible en el contenedor flex (.product-container) */
+    max-width: 100%; /* Asegura que la imagen no exceda el ancho del espacio asignado por flex:1 */
+    height: auto; /* Mantiene la proporción de la imagen */
+    display: block; /* Elimina espacio extra debajo de la imagen y permite aplicar márgenes si es necesario */
+    border: 1px solid #ddd; /* Mantiene el borde del diseño original de la imagen principal */
+    object-fit: contain; /* Asegura que toda la imagen sea visible dentro de sus límites, conservando la relación de aspecto */
+    box-sizing: border-box; /* Incluye el padding y el borde en el ancho y alto total del elemento */
+}
+
+/* Es importante asegurarse de que .product-info también tenga flex: 1;
+   Esto ya está definido en tu style.css:
+.product-info {
+    flex: 1; 
+}
+   Así, .single-product-image-display y .product-info compartirán el espacio por igual.
+*/
+
+
+.main-image-container {
+    margin-bottom: 15px;
+    position: relative; /* Para posicionar flechas si las añades */
+    max-width: 100%;
+}
+.arrow {
+    position: absolute;
+    top: 50%; /* Centra verticalmente */
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+    color: white;
+    padding: 10px 15px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none; /* Evita seleccionar el texto de la flecha */
+    transition: background-color 0.3s ease;
+}
+.arrow:hover {
+    background-color: rgba(0, 0, 0, 0.8); /* Más oscuro al pasar el ratón */
+}
+
+#prev-arrow {
+    left: 10px; /* Posición de la flecha izquierda */
+    border-radius: 5px 0 0 5px; /* Esquinas redondeadas */
+}
+
+#next-arrow {
+    right: 10px; /* Posición de la flecha derecha */
+    border-radius: 0 5px 5px 0; /* Esquinas redondeadas */
+}
+
+#main-product-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #ddd;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px; /* Espacio entre miniaturas */
+    flex-wrap: wrap; /* Permite que las miniaturas pasen a la siguiente línea si no caben */
+    justify-content: center; /* Centra las miniaturas horizontalmente */
+}
+
+.thumbnail {
+    width: 80px; /* Ancho de las miniaturas */
+    height: 80px; /* Alto de las miniaturas */
+    object-fit: cover; /* Asegura que la imagen cubra el espacio sin deformarse */
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.thumbnail:hover {
+    border-color: #bbb;
+}
+
+.thumbnail.active {
+    border-color: #007bff; /* Borde para la miniatura activa */
+}
+
+/* Columna Derecha */
+.product-info {
+    flex: 1; /* Ocupa la otra mitad del espacio */
+}
+
+.product-info h1 {
+    margin-top: 10;
+    font-size: 1.8em;
+    color: #333;
+}
+
+.price {
+    font-size: 1.5em;
+    color: #e67e22; /* Naranja similar al de la imagen */
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.sku {
+    font-size: 0.9em;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.description {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.flavor {
+    margin-bottom: 15px;
+    font-size: 0.95em;
+}
+
+.stock-status {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* --- Estilos para la Sección de Características --- */
+
+.product-features {
+    max-width: 1200px; /* Mismo ancho que el contenedor principal */
+    margin: 30px auto; /* Margen superior/inferior y centrado horizontal */
+    padding: 20px;
+    background-color: #fff; /* Fondo blanco */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Sombra similar */
+    border-top: 2px solid #eee; /* Una línea sutil de separación arriba */
+}
+
+.product-features h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee; /* Línea debajo del título */
+}
+
+.product-features ul {
+    list-style: disc; /* Estilo de viñeta estándar */
+    margin-left: 20px; /* Sangría para la lista */
+    padding-left: 20px;
+    color: #555; /* Color del texto de las características */
+    line-height: 1.7; /* Espaciado entre líneas */
+}
+
+.product-features li {
+    margin-bottom: 8px; /* Espacio debajo de cada característica */
+}
+
+ /* Styling for the button */
+        .buy-button {
+            /* --- NEW --- */
+            display: block; /* Treat the button as a block element */
+            margin-left: auto; /* Push the button to the right */
+            margin-right: 0; /* Ensure no automatic right margin interferes */
+            /* Add top/bottom margin for spacing from other elements */
+            margin-top: 20px;
+            margin-bottom: 20px;
+            /* --- END NEW --- */
+
+            /* Colors */
+            background-color: #2563eb; /* Blue background */
+            color: white;             /* White text */
+
+            /* Spacing & Sizing */
+            padding: 12px 24px;       /* Vertical and horizontal padding */
+            /* Set a max-width or width if needed, otherwise it takes minimum space */
+             width: fit-content; /* Adjust width to content */
+
+            /* Text & Font */
+            font-family: inherit;     /* Inherit font from body */
+            font-size: 1rem;          /* Standard font size */
+            font-weight: 600;         /* Semibold font weight */
+            text-align: center;       /* Center text */
+
+            /* Appearance */
+            border: none;             /* Remove default border */
+            border-radius: 0.5rem;    /* Rounded corners */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Medium shadow */
+            cursor: pointer;          /* Change cursor to pointer on hover */
+
+            /* Transitions for smooth effects */
+            transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+
+        /* Hover effect */
+        .buy-button:hover {
+            background-color: #1d4ed8; /* Darker blue on hover */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Slightly larger shadow */
+        }
+
+        /* Focus effect for accessibility */
+        .buy-button:focus {
+            outline: none;            /* Remove default outline */
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5); /* Add a blue ring as focus indicator */
+        }
+
+         /* Optional: Style for when the button is actively being pressed */
+         .buy-button:active {
+            background-color: #1e40af; /* Even darker blue when pressed */
+         }
+}
+
+/* Ajuste opcional para pantallas pequeñas si el contenedor principal se apila */
+@media (max-width: 768px) {
+    .product-features {
+        margin-top: 20px; /* Reducir margen superior cuando está apilado */
+    }
+}
+
+.notice {
+    background-color: #fff3cd; /* Amarillo claro */
+    border-left: 4px solid #ffeeba;
+    padding: 10px;
+    font-size: 0.9em;
+    color: #856404;
+}
+
+/* Media Query para pantallas pequeñas (opcional) */
+@media (max-width: 768px) {
+    .product-container {
+        flex-direction: column; /* Apila las columnas en vertical */
+    }
+}

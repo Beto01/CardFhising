@@ -1,0 +1,303 @@
+:root{   font-family: 'Montserrat', sans-serif;
+        --uno-color: #f1e3cb;
+        --dos-color: #f9b384;
+        --tres-color: #ca5116;
+        --cuarto-color: #581c0c;               
+        }
+a { text-decoration: none;}        
+
+ul{    list-style: none; }
+
+nav ul, nav ul li{  
+            margin: 0;
+            padding: 0;            
+}
+
+.contenedor {	
+    width: 100%;    
+    display: grid;
+    grid-gap: 20px;    
+    grid-template-areas: "header header header"
+                         "contenido contenido contenido" 
+                         "footer footer footer";
+                        }
+
+i{
+    padding-right: 20px;
+    padding-left: 20px;    
+    margin: 0px 10px 0px 10px; 
+    text-decoration: none;
+    color: #fff;
+   }
+
+nav {
+    width: 100%;
+    grid-area: header; 
+    position: fixed; /* menu navegador fijo */
+    z-index: 100;    
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+
+.nav li a{
+    display: block;
+    padding: 10px 10px;    
+    text-decoration: none;    
+    color: white;
+    transition: 0.3s;
+    font-size: 16px;
+    background-color: rgba(0, 0, 0, 0.9);
+
+     
+}
+.nav li a:hover{    background-color: var(--tres-color);  }
+
+.nav>li {    
+    float: left;   
+    transition: 0.3s;   
+}
+.nav >li >ul{
+    display: none;
+    position: absolute;
+    
+}
+.nav >li >ul >li ul{
+    display: none;
+    position: absolute;
+    min-width: 250px;
+
+}
+.nav li:hover > ul{    display: block;  }
+
+.nav li ul li {    position: relative;  }
+
+.nav li ul li ul{
+    right: -250px;
+    top: 0px;
+    float: right;
+    text-align: left;    
+}
+
+header>div.FondoPortada{
+	width: 100%;
+    height:300px;
+    background:rgba(0, 0, 0, 1);
+    background-image: url(imagenes/Logo2.jpg);
+    background-position: center;
+    background-size: 30%;
+    background-repeat: no-repeat;  
+
+}
+/*Aqui termina el Header y el nav y empieza el MAIN*/
+
+main{
+	grid-area: contenido;   
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: justify;       	
+}
+main>div.contenido{
+    border: 1px solid black;
+    width: 100%;
+    text-align: justify-all;
+    color: white;
+    margin: 2px 0px 0px 0px;
+    background-color: black;
+}
+
+main>.contenido>div>p{   
+    font-size: 24px;
+    text-align: justify;
+    margin: 10px 40px 5px 40px;    
+}
+
+main>div.tarjeta{	
+	width: 280px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 5px 2px 5px 2px;
+    text-align: center;   
+}
+main>div.tarjeta >p {
+    margin: 5px 20px 5px 20px;
+    text-align: justify;
+}
+
+main>div.tarjeta>a>div:hover{    background-size: 100%; }  
+
+.tarjeta > h3{    font-size: 1.8em; }
+
+.tarjeta > ul > li > a{
+    color: black;
+    transition: 0.1s;
+    font-weight: bold;
+}
+
+.listaE > li > a:hover{ color: var(--cuarto-color); }
+
+.listaE > li:hover{ background-color: var(--uno-color); }
+
+.listaE {   list-style-image: url(imagenes/pescado.jpg);    }
+
+.listaE li { border: 1px solid black;
+            border-radius: 5px;
+            padding: 5px 5px;
+            margin: 2px 40px 2px 0px;            
+            }      
+
+.lista-direccion{    text-align: justify;   }
+
+.tar1{  }
+
+/*Aqui termina el MAIN y empieza el Footer*/
+
+footer{
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: justify; 
+
+}
+
+footer .columna-izquierda{    
+    max-width: 500px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 10px 10px;    
+}
+
+footer .columna-derecha{   
+    max-width: 500px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 10px 10px    
+}
+
+.foot-container{    
+    color: white; 
+    max-width: 1300px;    
+    padding: 5px 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;    
+}
+.redes-sociales i:hover{    color: green;   }
+.redes-sociales{}
+
+.logo-foot{    max-width: 240px;    }
+
+.texto-foot p, .texto-foot h1, .texto-foot h2{
+        font-size: 15px;
+        display: inline-block;
+        margin: 1px 2px 1px 2px;
+    }
+
+
+/*--- Estilo de BTN sociales --------------  */
+.scl {
+    background-color: #f1f1f1;
+    display: inline-block;
+    height: 90px;
+    width: 90px;
+    margin: 5px;
+    border-radius: 30%;
+    text-align: center;
+    box-shadow: 0 5px 15px -5px #00000070;
+    color: #3498db;
+    overflow: hidden;
+    position: relative;
+}
+.scl i{
+    line-height: 90px;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.2s linear;    
+}
+
+.redes-sociales .wasap > i{    color: #00BB2D;  }
+.redes-sociales .correo > i{    color:var(--cuarto-color);  }
+.redes-sociales .feisbuk > i{   color: #2f5997; }
+.redes-sociales .yutub > i{   color: #c4302b; }
+.redes-sociales .insta > i{color: #bc1888;}
+.redes-sociales .tuiter > i{   color: #00acee; }
+
+.scl:hover i{
+        transform: scale(1.3);
+        color: #f1f1f1;
+}
+.scl::before{
+    content: "";
+    position: absolute;
+    width: 120%;
+    height: 120%;   
+    background-color: var(--tres-color);
+    transform: rotate(45deg);
+    left: -110%;
+    top: 90%;
+}
+.scl:hover::before{
+    animation: aaa 0.7s 1;
+    top: -10%;
+    left: -10%;
+}
+
+@keyframes aaa {
+    0%{
+        top: -110%;
+        left: 90%;
+        }50%{
+            top: 10%;
+            left: -30%;
+
+            }100%{
+                top: -10%;
+                left: -10%;
+            }
+}
+/*-----------Termina los estilo de BTN sociales--------------*/	
+
+@media screen and (max-width: 620px) {
+
+	main>.contenido>div>img{   
+    margin: 0px 0px 0px 0px;
+    width: 100%;
+    }
+    .contenido > div p{   margin: 0px 15px 0px 15px;    }
+    nav i{
+        font-size: 1em;    
+        padding: 0px 20px;
+    }
+    .nav li a{  
+    padding:8px 10px;      
+    font-size: 13px;      
+    }
+    .nav li ul li ul{
+    right: -250px;
+    top: 0px;
+    float: left;
+    text-align: left;
+    }
+    .foot-container{
+        padding: 15px 0px;
+    }
+   
+   header>div.FondoPortada{
+    width: 100%;
+    min-height:20px;
+    background: black;
+    background-image: url(imagenes/Logo2.jpg); 
+    background-position: center;
+    background-size: 80%;
+    background-repeat: no-repeat;  
+    }    
+
+}
+

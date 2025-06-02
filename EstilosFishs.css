@@ -1,0 +1,582 @@
+/* --- Reset & Base Styles --- */
+:root {
+    /* Modern Color Palette (adjust as needed) */
+    --primary-color: #000000; /* Dark Blue/Grey */
+    --secondary-color: #e74c3c; /* Red/Orange Accent */
+    --accent-color: #3498db; /* Bright Blue */
+    --light-bg: #ecf0f1; /* Light Grey Background */
+    --dark-text: #34495e; /* Dark Grey Text */
+    --light-text: #ffffff;
+    --border-color: #bdc3c7; /* Light Border */
+
+    /* Font */
+    --main-font: 'Inter', sans-serif; /* Using Inter */
+
+    /* Spacing */
+    --spacing-small: 8px;
+    --spacing-medium: 16px;
+    --spacing-large: 32px;
+
+    /* Transitions */
+    --transition-speed: 0.3s;
+}
+
+/* Basic Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth; /* Smooth scrolling */
+    font-size: 16px; /* Base font size */
+}
+
+body {
+    font-family: var(--main-font);
+    line-height: 1.6;
+    color: var(--dark-text);
+    background-color: var(--light-bg); /* Light background for the body */
+    -webkit-font-smoothing: antialiased; /* Smoother fonts on WebKit */
+    -moz-osx-font-smoothing: grayscale; /* Smoother fonts on Firefox */
+}
+
+a {
+    text-decoration: none;
+    color: var(--secondary-color); /* Consistent link color */
+    transition: color var(--transition-speed) ease;
+}
+
+a:hover {
+    color: var(--primary-color); /* Darken link on hover */
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%; /* Responsive images */
+    height: auto;
+    display: block; /* Remove extra space below images */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700; /* Bold headings */
+    line-height: 1.2;
+    margin-bottom: var(--spacing-medium);
+    color: var(--primary-color); /* Darker headings */
+}
+
+/* --- Layout --- */
+.site-container {
+    max-width: 1400px; /* Max width for content */
+    margin: 0 auto; /* Center the container */
+    padding: 0 var(--spacing-medium); /* Padding on the sides */
+    background-color: var(--light-text); /* White background for content area */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: var(--light-text); /* White header background */
+    position: relative; /* Needed for absolute positioning of nav */
+}
+
+.main-nav {
+    background-color: var(--primary-color); /* Dark background for nav */
+    position: sticky; /* Sticky navigation */
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav {
+    display: flex; /* Use flexbox for horizontal layout */
+    justify-content: center; /* Center nav items */
+    max-width: 1200px; /* Limit nav width */
+    margin: 0 auto; /* Center the nav list */
+}
+
+.nav > li {
+    position: relative; /* For dropdown positioning */
+}
+
+.nav li a {
+    display: block;
+    color: var(--light-text);
+    padding: var(--spacing-medium) var(--spacing-medium);
+    font-size: 1rem;
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+    white-space: nowrap; /* Prevent text wrapping */
+}
+
+.nav li a:hover,
+.nav li:hover > a { /* Keep parent highlighted when hovering dropdown */
+    background-color: var(--secondary-color);
+    color: var(--light-text);
+}
+
+.nav li a i {
+    margin-right: var(--spacing-small);
+    width: 1.2em; /* Ensure icons align */
+    text-align: center;
+}
+
+/* Dropdown Menus */
+.nav ul {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%; /* Position below parent */
+    background-color: var(--primary-color);
+    min-width: 220px; /* Width of dropdown */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 4px 4px; /* Rounded bottom corners */
+    z-index: 1001;
+}
+
+.nav ul ul {
+    left: 100%; /* Position sub-dropdown to the right */
+    top: 0; /* Align top */
+    border-radius: 0 4px 4px 4px; /* Adjust rounding */
+}
+
+.nav li:hover > ul {
+    display: block;
+}
+
+.nav ul li {
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Subtle separator */
+}
+
+.nav ul li a {
+    padding: var(--spacing-small) var(--spacing-medium);
+    font-size: 0.95rem;
+}
+
+.nav ul li a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Arrows for dropdowns */
+.nav-arrow {
+    font-size: 0.7em;
+    margin-left: var(--spacing-small);
+    vertical-align: middle;
+    transition: transform var(--transition-speed) ease;
+}
+
+.sub-arrow {
+    float: right; /* Position sub-menu arrow to the right */
+    margin-left: auto;
+}
+
+.nav li:hover > a > .nav-arrow {
+    transform: rotate(180deg); /* Flip arrow on hover */
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    width: 100%;
+    height: 350px; /* Adjust height as needed */
+    background-color: var(--primary-color); /* Fallback color */
+    background-image: url('imagenes/Logo2.jpg'); /* Use the logo as background */
+    background-position: center center;
+    background-size: contain; /* Scale logo down to fit */
+    background-repeat: no-repeat;
+    position: relative; /* For overlay */
+    display: flex; /* To center content if added */
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px; /* Adjust based on nav height if fixed */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(44, 62, 80, 0.3); /* Semi-transparent overlay */
+    z-index: 1;
+}
+
+/* --- Main Content --- */
+main {
+    padding: var(--spacing-large) 0; /* Padding top and bottom */
+}
+
+/* Intro Section */
+.intro-section {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto var(--spacing-large) auto;
+    padding: 0 var(--spacing-medium);
+}
+
+.intro-section h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-medium);
+    color: var(--primary-color);
+}
+
+.intro-section p {
+    font-size: 1.1rem;
+    color: var(--dark-text);
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    gap: var(--spacing-medium); /* Gap between cards */
+    padding: 0 var(--spacing-medium); /* Padding for the grid container */
+}
+
+/* Product Cards */
+.tarjeta {
+    background-color: var(--light-text);
+    border: 1px solid var(--border-color);
+    border-radius: 8px; /* Rounded corners */
+    overflow: hidden; /* Clip content */
+    display: flex;
+    flex-direction: column; /* Stack image and content */
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px); /* Lift card on hover */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-imagen-link {
+    display: block; /* Make link a block element */
+    position: relative; /* For placeholder */
+}
+
+.tarjeta-imagen {
+    width: 100%;
+    height: 220px; /* Fixed height for images */
+    background-size: cover; /* Cover the area */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: var(--light-bg); /* Fallback background */
+    position: relative; /* For placeholder text */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Placeholder text for images */
+.imagen-placeholder {
+    position: absolute;
+    color: var(--dark-text);
+    font-size: 0.9rem;
+    opacity: 0.15;
+    text-align: center;
+    padding: var(--spacing-small);
+}
+
+/* Specific background images for cards */
+.tar1 { background-image: url(imagenes/Chufas2.jpg); }
+.tar2 { background-image: url(imagenes/Boilies2.jpg); }
+.tar3 { background-image: url(imagenes/popup.jpg); } /* Assuming this exists */
+.tar4 { background-image: url(imagenes/liquidos.jpg); }
+.tar5 { background-image: url(imagenes/LiqDipsopt.jpg); }
+.tar6 { background-image: url(imagenes/Popups4.jpg); }
+.tar7 { background-image: url(imagenes/Boilies.jpg); }
+
+/* Card Content */
+.tarjeta-contenido {
+    padding: var(--spacing-medium);
+    flex-grow: 1; /* Allow content to fill space */
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-contenido h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: var(--spacing-small);
+    color: var(--primary-color);
+}
+
+.tarjeta-contenido p {
+    margin-bottom: var(--spacing-medium);
+    flex-grow: 1; /* Push button to bottom */
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Card Button */
+.tarjeta-boton {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--light-text);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 4px;
+    text-align: center;
+    font-weight: 700;
+    transition: background-color var(--transition-speed) ease;
+    margin-top: auto; /* Stick to bottom */
+    align-self: flex-start; /* Align button left */
+}
+
+.tarjeta-boton:hover {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+}
+
+/* List styling inside cards */
+.listaE {
+    list-style: none; /* Remove default list style */
+    padding-left: 0; /* Remove default padding */
+    margin-top: var(--spacing-small);
+}
+
+.listaE li {
+    margin-bottom: var(--spacing-small);
+    border: none; /* Remove old border */
+    padding: 0; /* Remove old padding */
+}
+
+.listaE li a {
+    color: var(--dark-text);
+    font-weight: normal; /* Regular weight for list items */
+    font-size: 0.95rem;
+    transition: color var(--transition-speed) ease;
+    display: block; /* Make link fill width */
+    padding: 4px 0; /* Add some padding */
+}
+.listaE li a::before { /* Add a subtle bullet point */
+    content: '› ';
+    color: var(--secondary-color);
+    margin-right: 5px;
+}
+
+.listaE li a:hover {
+    color: var(--secondary-color);
+}
+
+
+/* --- Footer --- */
+footer {
+    background-color: var(--primary-color); /* Dark footer */
+    color: var(--light-bg); /* Light text */
+    padding: var(--spacing-large) 0;
+    margin-top: var(--spacing-large); /* Space above footer */
+}
+
+.foot-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-medium);
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    justify-content: space-between;
+    align-items: flex-start; /* Align items to the top */
+    gap: var(--spacing-medium); /* Gap between columns */
+}
+
+.columna-izquierda,
+.columna-derecha {
+    flex: 1; /* Allow columns to grow */
+    min-width: 280px; /* Minimum width before wrapping */
+}
+
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center logo and text */
+    text-align: center;
+}
+
+.logo-foot {
+    max-width: 180px; /* Smaller logo in footer */
+    margin-bottom: var(--spacing-medium);
+}
+
+.texto-foot p {
+    font-size: 0.9rem;
+    opacity: 0.8; /* Slightly faded text */
+    margin: 0;
+}
+
+.columna-derecha {
+    text-align: center;
+}
+
+.columna-derecha h4 {
+    color: var(--light-text);
+    margin-bottom: var(--spacing-medium);
+    font-size: 1.2rem;
+}
+
+.columna-derecha p {
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-medium);
+    opacity: 0.9;
+}
+
+/* Social Media Icons */
+.redes-sociales {
+    display: flex;
+    justify-content: center; /* Center icons */
+    flex-wrap: wrap;
+    gap: var(--spacing-small);
+}
+
+.scl {
+    display: inline-flex; /* Use flex for centering icon */
+    align-items: center;
+    justify-content: center;
+    height: 45px; /* Slightly smaller */
+    width: 45px;
+    background-color: rgba(255, 255, 255, 0.1); /* Subtle background */
+    border-radius: 50%;
+    color: var(--light-text); /* Default icon color */
+    font-size: 1.2rem; /* Icon size */
+    transition: background-color var(--transition-speed) ease, transform var(--transition-speed) ease;
+    position: relative;
+    overflow: visible; /* Allow potential hover effects */
+    box-shadow: none; /* Remove old shadow */
+}
+
+.scl i {
+    line-height: 1; /* Reset line height */
+    margin: 0; /* Reset margins */
+    padding: 0; /* Reset padding */
+    transition: transform var(--transition-speed) ease;
+}
+
+.scl:hover {
+    background-color: var(--secondary-color); /* Accent color on hover */
+    transform: translateY(-3px); /* Lift icon slightly */
+}
+
+.scl:hover i {
+     transform: scale(1.1); /* Slightly enlarge icon */
+}
+
+/* Remove old ::before animation */
+.scl::before {
+    display: none;
+}
+
+/* --- Responsive Design --- */
+@media screen and (max-width: 768px) {
+    html {
+        font-size: 15px; /* Slightly smaller base font on smaller screens */
+    }
+
+    .nav {
+        justify-content: space-around; /* Space out items more */
+    }
+
+    .nav li a {
+        padding: var(--spacing-medium) var(--spacing-small); /* Reduce padding */
+        font-size: 0.9rem;
+    }
+
+    /* Hide text labels on mobile nav if desired */
+    .nav-text {
+       /* display: none; */ /* Uncomment to hide text */
+    }
+     .nav li a i {
+        margin-right: 0; /* Remove margin if text is hidden */
+    }
+
+    /* Adjust dropdown positioning if needed */
+    .nav ul {
+        min-width: 180px;
+    }
+    .nav ul ul {
+        /* Consider making submenus appear below instead of right */
+        left: 0;
+        top: 100%;
+        border-radius: 0 0 4px 4px;
+    }
+     .nav ul li:hover > ul {
+        /* Adjust display logic if needed for touch */
+     }
+     .sub-arrow {
+        /* Adjust arrow display if needed */
+     }
+
+
+    .hero-section {
+        height: 250px; /* Smaller hero */
+        margin-top: 55px; /* Adjust based on mobile nav height */
+        background-size: contain; /* Ensure logo fits */
+    }
+
+    .intro-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Adjust min card width */
+        gap: var(--spacing-small);
+        padding: 0 var(--spacing-small);
+    }
+
+    .tarjeta-contenido {
+        padding: var(--spacing-small);
+    }
+
+    .tarjeta-contenido h3 {
+        font-size: 1.2rem;
+    }
+
+    .foot-container {
+        flex-direction: column; /* Stack footer columns */
+        align-items: center; /* Center items */
+        text-align: center;
+    }
+
+    .columna-izquierda,
+    .columna-derecha {
+        width: 100%; /* Full width columns */
+        margin-bottom: var(--spacing-medium);
+    }
+    .columna-derecha p {
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+     html {
+        font-size: 14px;
+    }
+    .hero-section {
+        height: 200px;
+    }
+     .intro-section h2 {
+        font-size: 1.6rem;
+    }
+    .intro-section p {
+        font-size: 1rem;
+    }
+     .product-grid {
+        grid-template-columns: 1fr; /* Single column layout */
+    }
+    .nav {
+        /* Consider implementing a mobile menu (hamburger icon) for very small screens */
+        /* This requires JavaScript */
+        flex-wrap: wrap; /* Allow nav items to wrap if too many */
+    }
+    .nav li a {
+        font-size: 0.85rem;
+        padding: 10px 8px;
+    }
+
+}
+
