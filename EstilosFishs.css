@@ -367,106 +367,193 @@ main {
 
 /* --- Footer --- */
 footer {
-    background-color: var(--primary-color); /* Dark footer */
-    color: var(--light-bg); /* Light text */
-    padding: var(--spacing-large) 0;
-    margin-top: var(--spacing-large); /* Space above footer */
+    background-color: var(--primary-color, #2c3e50); /* Fallback color */
+    color: var(--light-bg, #ecf0f1);
+    padding: var(--spacing-large, 32px) 0;
+    margin-top: var(--spacing-large, 32px);
+    font-size: 0.95rem; /* Base font size for footer */
 }
 
 .foot-container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 var(--spacing-medium);
+    padding: 0 var(--spacing-medium, 16px);
     display: flex;
-    flex-wrap: wrap; /* Allow wrapping on smaller screens */
-    justify-content: space-between;
-    align-items: flex-start; /* Align items to the top */
-    gap: var(--spacing-medium); /* Gap between columns */
+    flex-direction: column; /* Mobile-first: stack columns */
+    gap: var(--spacing-medium, 16px);
 }
 
-.columna-izquierda,
-.columna-derecha {
+.footer-column {
     flex: 1; /* Allow columns to grow */
-    min-width: 280px; /* Minimum width before wrapping */
+    padding: var(--spacing-small, 8px);
+    text-align: center; /* Center text in columns for mobile */
 }
 
-.columna-izquierda {
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* Center logo and text */
-    text-align: center;
+.footer-column h4 {
+    color: var(--light-text, #ffffff);
+    margin-bottom: var(--spacing-medium, 16px);
+    font-size: 1.3rem;
+    position: relative;
+    padding-bottom: var(--spacing-small, 8px);
 }
 
-.logo-foot {
-    max-width: 180px; /* Smaller logo in footer */
-    margin-bottom: var(--spacing-medium);
+.footer-column h4::after { /* Underline effect for headings */
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--secondary-color, #e74c3c);
 }
 
-.texto-foot p {
-    font-size: 0.9rem;
-    opacity: 0.8; /* Slightly faded text */
+.footer-about .logo-foot {
+    max-width: 150px; /* Slightly smaller logo */
+    margin: 0 auto var(--spacing-medium, 16px) auto; /* Center logo */
+    display: block;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    margin-top: var(--spacing-medium, 16px);
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
     margin: 0;
 }
 
-.columna-derecha {
-    text-align: center;
+.footer-links ul li {
+    margin-bottom: var(--spacing-small, 8px);
 }
 
-.columna-derecha h4 {
-    color: var(--light-text);
-    margin-bottom: var(--spacing-medium);
-    font-size: 1.2rem;
+.footer-links ul li a {
+    color: var(--light-bg, #ecf0f1);
+    transition: color var(--transition-speed, 0.3s) ease, padding-left var(--transition-speed, 0.3s) ease;
 }
 
-.columna-derecha p {
-    font-size: 0.95rem;
-    margin-bottom: var(--spacing-medium);
-    opacity: 0.9;
+.footer-links ul li a:hover,
+.footer-links ul li a:focus {
+    color: var(--secondary-color, #e74c3c);
+    padding-left: 4px; /* Slight indent on hover */
 }
 
-/* Social Media Icons */
+.footer-links ul li a:focus {
+    outline: 2px dashed var(--secondary-color, #e74c3c);
+    outline-offset: 2px;
+}
+
+.footer-contact address p {
+    margin-bottom: var(--spacing-small, 8px);
+    line-height: 1.6;
+}
+
+.footer-contact address a {
+    color: var(--light-bg, #ecf0f1);
+    text-decoration: underline;
+}
+
+.footer-contact address a:hover {
+    color: var(--secondary-color, #e74c3c);
+    text-decoration: none;
+}
+
 .redes-sociales {
     display: flex;
-    justify-content: center; /* Center icons */
+    justify-content: center;
     flex-wrap: wrap;
-    gap: var(--spacing-small);
+    gap: var(--spacing-medium, 16px); /* Increased gap for better touch targets */
+    margin-top: var(--spacing-medium, 16px);
 }
 
 .scl {
-    display: inline-flex; /* Use flex for centering icon */
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    height: 45px; /* Slightly smaller */
-    width: 45px;
-    background-color: rgba(255, 255, 255, 0.1); /* Subtle background */
+    height: 40px; /* Standardized size */
+    width: 40px;
+    background-color: rgba(255, 255, 255, 0.15); /* Slightly more visible background */
     border-radius: 50%;
-    color: var(--light-text); /* Default icon color */
-    font-size: 1.2rem; /* Icon size */
-    transition: background-color var(--transition-speed) ease, transform var(--transition-speed) ease;
-    position: relative;
-    overflow: visible; /* Allow potential hover effects */
-    box-shadow: none; /* Remove old shadow */
+    color: var(--light-text, #ffffff);
+    font-size: 1.1rem; /* Adjusted icon size */
+    transition: background-color var(--transition-speed, 0.3s) ease, transform var(--transition-speed, 0.3s) ease, color var(--transition-speed, 0.3s) ease;
+}
+
+.scl:hover, .scl:focus { /* Added focus state for accessibility */
+    background-color: var(--secondary-color, #e74c3c);
+    color: var(--light-text, #ffffff);
+    transform: translateY(-2px) scale(1.05); /* More subtle lift and scale */
+    outline: 2px solid var(--secondary-color, #e74c3c); /* Explicit focus outline */
+    outline-offset: 1px;
 }
 
 .scl i {
-    line-height: 1; /* Reset line height */
-    margin: 0; /* Reset margins */
-    padding: 0; /* Reset padding */
-    transition: transform var(--transition-speed) ease;
+    transition: transform var(--transition-speed, 0.3s) ease;
 }
 
-.scl:hover {
-    background-color: var(--secondary-color); /* Accent color on hover */
-    transform: translateY(-3px); /* Lift icon slightly */
+/* Desktop styles - apply when screen width is 769px or more */
+@media screen and (min-width: 769px) {
+    .foot-container {
+        flex-direction: row; /* Arrange columns side-by-side */
+        justify-content: space-between;
+        align-items: flex-start; /* Align items to the top of each column */
+        text-align: left; /* Align text to the left for desktop */
+    }
+
+    .footer-column {
+        text-align: left; /* Override mobile center alignment */
+        min-width: 200px; /* Ensure columns have some minimum width */
+    }
+
+    .footer-column.footer-about {
+        flex-basis: 30%; /* Example: give more space to about section if needed */
+    }
+    .footer-column.footer-links {
+        flex-basis: 25%;
+    }
+    .footer-column.footer-contact {
+        flex-basis: 40%;
+    }
+
+    .footer-about .logo-foot {
+        margin-left: 0; /* Align logo to left */
+    }
+
+    .footer-column h4::after { /* Adjust underline for left alignment */
+        left: 0;
+        transform: translateX(0);
+    }
+
+    .redes-sociales {
+        justify-content: flex-start; /* Align icons to the left */
+    }
 }
 
-.scl:hover i {
-     transform: scale(1.1); /* Slightly enlarge icon */
-}
-
-/* Remove old ::before animation */
-.scl::before {
-    display: none;
+/* Tablet styles - specific adjustments if needed between mobile and desktop */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+    .foot-container {
+        gap: var(--spacing-large, 32px); /* Larger gap for tablets */
+    }
+    .footer-column h4 {
+        font-size: 1.2rem;
+    }
+    /* Example: stack two columns then one, or keep stacked if design prefers */
+    /* For now, it inherits mobile stacking or desktop side-by-side based on width */
+    /* If we want 2-1 stacking:
+    .foot-container {
+        flex-wrap: wrap;
+    }
+    .footer-column.footer-about, .footer-column.footer-links {
+        flex-basis: calc(50% - var(--spacing-medium, 16px));
+    }
+    .footer-column.footer-contact {
+        flex-basis: 100%;
+        margin-top: var(--spacing-medium, 16px);
+    }
+    */
 }
 
 /* --- Responsive Design --- */
@@ -534,22 +621,20 @@ footer {
         font-size: 1.2rem;
     }
 
-    .foot-container {
-        flex-direction: column; /* Stack footer columns */
-        align-items: center; /* Center items */
-        text-align: center;
-    }
+    /* .foot-container is already column for mobile by default, so no need to repeat */
+    /* .footer-column is already centered for mobile by default */
 
-    .columna-izquierda,
-    .columna-derecha {
-        width: 100%; /* Full width columns */
-        margin-bottom: var(--spacing-medium);
-    }
-    .columna-derecha p {
-        max-width: 90%;
-        margin-left: auto;
-        margin-right: auto;
-    }
+    /* Specific overrides for footer columns if needed at this breakpoint, */
+    /* but the new CSS is mobile-first, so these might not be necessary */
+    /* or might need to be adjusted based on the new structure. */
+
+    /* For example, if the old .columna-izquierda and .columna-derecha had specific
+       behaviors at this breakpoint that need to be replicated with .footer-column,
+       those would go here. However, the new CSS aims for a more streamlined
+       mobile-first approach. */
+
+    /* The new tablet media query @media screen and (min-width: 481px) and (max-width: 768px)
+       also handles some intermediate states. We should ensure there are no conflicts. */
 }
 
 @media screen and (max-width: 480px) {
