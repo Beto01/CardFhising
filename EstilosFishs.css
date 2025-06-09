@@ -85,9 +85,12 @@ header {
     background-color: var(--light-text); /* White header background */
     position: relative; /* Needed for absolute positioning of nav */
 }
-
+header .main-nav,header nav { /* Changed selector */
+    background-color: var(--primary-color);
+    /* all other existing .main-nav styles will be here */
+}
 .main-nav {
-    background-color: var(--primary-color); /* Dark background for nav */
+   /* background-color: var(--primary-color);  Dark background for nav */
     position: sticky; /* Sticky navigation */
     top: 0;
     z-index: 1000;
