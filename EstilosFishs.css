@@ -86,7 +86,7 @@ header {
     position: relative; /* Needed for absolute positioning of nav */
 }
 
-.main-nav {
+header .main-nav {
     background-color: var(--primary-color); /* Dark background for nav */
     position: sticky; /* Sticky navigation */
     top: 0;
