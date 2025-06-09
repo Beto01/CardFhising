@@ -236,6 +236,7 @@ main {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
     gap: var(--spacing-medium); /* Gap between cards */
     padding: 0 var(--spacing-medium); /* Padding for the grid container */
+    width: 100%; /* FIX: Ensure grid takes full width inside its flex parent */
 }
 
 /* Product Cards */
@@ -677,7 +678,7 @@ footer {
 }
 
 main{
-	grid-area: contenido;
+    grid-area: contenido;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -685,14 +686,14 @@ main{
     text-align: justify;
 }
 main>.contenido>h1{
-	margin: 50px 0px 5px 0px;
-	text-align: center;
-	font-variant: small-caps;
+    margin: 50px 0px 5px 0px;
+    text-align: center;
+    font-variant: small-caps;
 
 }
 main>.contenido>div>img{
-	float: left;
-	margin: 0px 0px 0px 0px;
+    float: left;
+    margin: 0px 0px 0px 0px;
 }
 main>.contenido>div>p{
     font-size: 20px;
@@ -759,10 +760,10 @@ i{
 
 @media screen and (max-width: 620px) {
 
-	main>.contenido>div>img{
-	margin: 0px 0px 0px 0px;
-	width: 100%;
-	}
+    main>.contenido>div>img{
+    margin: 0px 0px 0px 0px;
+    width: 100%;
+    }
     .contenido > div p{   margin: 0px 15px 0px 15px;    }
 
     .nav li a{
