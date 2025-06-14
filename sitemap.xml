@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Página Principal -->
+  <url>
+    <loc>https://www.royalbaits.es/index.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Páginas de Productos -->
+  <url>
+    <loc>https://www.royalbaits.es/chufajumbo.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.royalbaits.es/Boilies.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.royalbaits.es/popup.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.royalbaits.es/Liquidos.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Página de Puntos de Venta -->
+  <url>
+    <loc>https://www.royalbaits.es/Distribuidores.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Páginas Legales y de Navegación -->
+  <url>
+    <loc>https://www.royalbaits.es/politica-privacidad.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.royalbaits.es/terminos-uso.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.royalbaits.es/mapa-sitio.html</loc>
+    <lastmod>2025-06-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+<!--hijos de ChufaJumbo.html -->
+  <url>
+    <loc>http://www.royalbaits.es/nutritium.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/ajo.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/almejaScopex.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/almeja.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/avellana.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/bananaCoco.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/banana.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/chicle.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/krill.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/limaLimon.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/maizDulce.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/melocotonPina.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/melocoton.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/melonMiel.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/melonPina.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/monsterCrab.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/mora.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/mulberryFlore.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/Pina.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/plum.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/scopex.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/squid.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/superspecias.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/theNut.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/tuttiFruti.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>http://www.royalbaits.es/MilkyPower.html</loc>
+    <lastmod>2025-06-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!--hijos de Boilies.html -->
+
+<url>
+  <loc>http://www.royalbaits.es/B_MilkyPower.html</loc>
+  <lastmod>2025-06-10</lastmod>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>http://www.royalbaits.es/B_nutritiunPlus.html</loc>
+  <lastmod>2025-06-10</lastmod>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>http://www.royalbaits.es/B_pinaStar.html</loc>
+  <lastmod>2025-06-10</lastmod>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>http://www.royalbaits.es/B_almeja.html</loc>
+  <lastmod>2025-06-10</lastmod>
+  <priority>0.8</priority>
+</url>
+<url>
+  <loc>http://www.royalbaits.es/B_melon_Miel.html</loc>
+  <lastmod>2025-06-10</lastmod>
+  <priority>0.8</priority>
+</url>
+
+</urlset>

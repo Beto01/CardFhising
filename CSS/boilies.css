@@ -42,6 +42,7 @@
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra más suave y moderna */
     overflow: hidden; /* Asegura que la imagen no se salga de los bordes redondeados */
     display: flex;
+    max-width: 800px;    
     flex-direction: column; /* Apila imagen y contenido verticalmente */
     transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
     font-family: 'Montserrat', sans-serif; /* Aplicando la fuente principal a toda la tarjeta */

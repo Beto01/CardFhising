@@ -476,9 +476,9 @@ footer {
 .scl {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    height: 40px; /* Standardized size */
-    width: 40px;
+    justify-content: safe center;    
+    height: 50px; /* Standardized size */
+    width: 50px;
     background-color: rgba(255, 255, 255, 0.15); /* Slightly more visible background */
     border-radius: 50%;
     color: var(--light-text, #ffffff);
