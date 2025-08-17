@@ -1,16 +1,23 @@
 /* --- Reset & Base Styles --- */
 :root {
     /* Modern Color Palette (adjust as needed) */
-    --primary-color: #000000; /* Dark Blue/Grey */
-    --secondary-color: #e74c3c; /* Red/Orange Accent */
-    --accent-color: #3498db; /* Bright Blue */
-    --light-bg: #ecf0f1; /* Light Grey Background */
-    --dark-text: #34495e; /* Dark Grey Text */
+    --primary-color: #000000;
+    /* Dark Blue/Grey */
+    --secondary-color: #e74c3c;
+    /* Red/Orange Accent */
+    --accent-color: #3498db;
+    /* Bright Blue */
+    --light-bg: #ecf0f1;
+    /* Light Grey Background */
+    --dark-text: #34495e;
+    /* Dark Grey Text */
     --light-text: #ffffff;
-    --border-color: #bdc3c7; /* Light Border */
+    --border-color: #bdc3c7;
+    /* Light Border */
 
     /* Font */
-    --main-font: 'Inter', sans-serif; /* Using Inter */
+    --main-font: 'Inter', sans-serif;
+    /* Using Inter */
 
     /* Spacing */
     --spacing-small: 8px;
@@ -31,27 +38,34 @@
 }
 
 html {
-    scroll-behavior: smooth; /* Smooth scrolling */
-    font-size: 16px; /* Base font size */
+    scroll-behavior: smooth;
+    /* Smooth scrolling */
+    font-size: 16px;
+    /* Base font size */
 }
 
 body {
     font-family: var(--main-font);
     line-height: 1.6;
     color: var(--dark-text);
-    background-color: var(--light-bg); /* Light background for the body */
-    -webkit-font-smoothing: antialiased; /* Smoother fonts on WebKit */
-    -moz-osx-font-smoothing: grayscale; /* Smoother fonts on Firefox */
+    background-color: var(--light-bg);
+    /* Light background for the body */
+    -webkit-font-smoothing: antialiased;
+    /* Smoother fonts on WebKit */
+    -moz-osx-font-smoothing: grayscale;
+    /* Smoother fonts on Firefox */
 }
 
 a {
     text-decoration: none;
-    color: var(--secondary-color); /* Consistent link color */
+    color: var(--secondary-color);
+    /* Consistent link color */
     transition: color var(--transition-speed) ease;
 }
 
 a:hover {
-    color: var(--primary-color); /* Darken link on hover */
+    color: var(--primary-color);
+    /* Darken link on hover */
 }
 
 ul {
@@ -59,39 +73,60 @@ ul {
 }
 
 img {
-    max-width: 100%; /* Responsive images */
+    max-width: 100%;
+    /* Responsive images */
     height: auto;
-    display: block; /* Remove extra space below images */
+    display: block;
+    /* Remove extra space below images */
 }
 
-h1, h2, h3, h4, h5, h6 {
-    font-weight: 700; /* Bold headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    /* Bold headings */
     line-height: 1.2;
     margin-bottom: var(--spacing-medium);
-    color: var(--primary-color); /* Darker headings */
+    color: var(--primary-color);
+    /* Darker headings */
 }
 
 /* --- Layout --- */
 .site-container {
-    max-width: 1400px; /* Max width for content */
-    margin: 0 auto; /* Center the container */
-    padding: 0 var(--spacing-medium); /* Padding on the sides */
-    background-color: var(--light-text); /* White background for content area */
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 1400px;
+    /* Max width for content */
+    margin: 0 auto;
+    /* Center the container */
+    padding: 0 var(--spacing-medium);
+    /* Padding on the sides */
+    background-color: var(--light-text);
+    /* White background for content area */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* Subtle shadow */
 }
 
 /* --- Header & Navigation --- */
 header {
-    background-color: var(--light-text); /* White header background */
-    position: relative; /* Needed for absolute positioning of nav */
+    background-color: var(--light-text);
+    /* White header background */
+    position: relative;
+    /* Needed for absolute positioning of nav */
 }
-header .main-nav,header nav { /* Changed selector */
+
+header .main-nav,
+header nav {
+    /* Changed selector */
     background-color: var(--primary-color);
     /* all other existing .main-nav styles will be here */
 }
+
 .main-nav {
-   /* background-color: var(--primary-color);  Dark background for nav */
-    position: sticky; /* Sticky navigation */
+    /* background-color: var(--primary-color);  Dark background for nav */
+    position: sticky;
+    /* Sticky navigation */
     top: 0;
     z-index: 1000;
     width: 100%;
@@ -99,14 +134,19 @@ header .main-nav,header nav { /* Changed selector */
 }
 
 .nav {
-    display: flex; /* Use flexbox for horizontal layout */
-    justify-content: center; /* Center nav items */
-    max-width: 1200px; /* Limit nav width */
-    margin: 0 auto; /* Center the nav list */
+    display: flex;
+    /* Use flexbox for horizontal layout */
+    justify-content: center;
+    /* Center nav items */
+    max-width: 1200px;
+    /* Limit nav width */
+    margin: 0 auto;
+    /* Center the nav list */
 }
 
-.nav > li {
-    position: relative; /* For dropdown positioning */
+.nav>li {
+    position: relative;
+    /* For dropdown positioning */
 }
 
 .nav li a {
@@ -115,18 +155,21 @@ header .main-nav,header nav { /* Changed selector */
     padding: var(--spacing-medium) var(--spacing-medium);
     font-size: 1rem;
     transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
-    white-space: nowrap; /* Prevent text wrapping */
+    white-space: nowrap;
+    /* Prevent text wrapping */
 }
 
 .nav li a:hover,
-.nav li:hover > a { /* Keep parent highlighted when hovering dropdown */
+.nav li:hover>a {
+    /* Keep parent highlighted when hovering dropdown */
     background-color: var(--secondary-color);
     color: var(--light-text);
 }
 
 .nav li a i {
     margin-right: var(--spacing-small);
-    width: 1.2em; /* Ensure icons align */
+    width: 1.2em;
+    /* Ensure icons align */
     text-align: center;
 }
 
@@ -135,26 +178,33 @@ header .main-nav,header nav { /* Changed selector */
     display: none;
     position: absolute;
     left: 0;
-    top: 100%; /* Position below parent */
+    top: 100%;
+    /* Position below parent */
     background-color: var(--primary-color);
-    min-width: 220px; /* Width of dropdown */
+    min-width: 220px;
+    /* Width of dropdown */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    border-radius: 0 0 4px 4px; /* Rounded bottom corners */
+    border-radius: 0 0 4px 4px;
+    /* Rounded bottom corners */
     z-index: 1001;
 }
 
 .nav ul ul {
-    left: 100%; /* Position sub-dropdown to the right */
-    top: 0; /* Align top */
-    border-radius: 0 4px 4px 4px; /* Adjust rounding */
+    left: 100%;
+    /* Position sub-dropdown to the right */
+    top: 0;
+    /* Align top */
+    border-radius: 0 4px 4px 4px;
+    /* Adjust rounding */
 }
 
-.nav li:hover > ul {
+.nav li:hover>ul {
     display: block;
 }
 
 .nav ul li {
-    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Subtle separator */
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    /* Subtle separator */
 }
 
 .nav ul li a {
@@ -175,28 +225,37 @@ header .main-nav,header nav { /* Changed selector */
 }
 
 .sub-arrow {
-    float: right; /* Position sub-menu arrow to the right */
+    float: right;
+    /* Position sub-menu arrow to the right */
     margin-left: auto;
 }
 
-.nav li:hover > a > .nav-arrow {
-    transform: rotate(180deg); /* Flip arrow on hover */
+.nav li:hover>a>.nav-arrow {
+    transform: rotate(180deg);
+    /* Flip arrow on hover */
 }
 
 /* --- Hero Section --- */
 .hero-section {
     width: 100%;
-    height: 350px; /* Adjust height as needed */
-    background-color: var(--primary-color); /* Fallback color */
-    background-image: url('imagenes/Logo2.jpg'); /* Use the logo as background */
+    height: 350px;
+    /* Adjust height as needed */
+    background-color: var(--primary-color);
+    /* Fallback color */
+    background-image: url('imagenes/Logo2.jpg');
+    /* Use the logo as background */
     background-position: center center;
-    background-size: contain; /* Scale logo down to fit */
+    background-size: contain;
+    /* Scale logo down to fit */
     background-repeat: no-repeat;
-    position: relative; /* For overlay */
-    display: flex; /* To center content if added */
+    position: relative;
+    /* For overlay */
+    display: flex;
+    /* To center content if added */
     align-items: center;
     justify-content: center;
-    margin-top: 60px; /* Adjust based on nav height if fixed */
+    margin-top: 60px;
+    /* Adjust based on nav height if fixed */
 }
 
 .hero-overlay {
@@ -205,13 +264,15 @@ header .main-nav,header nav { /* Changed selector */
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(44, 62, 80, 0.3); /* Semi-transparent overlay */
+    background-color: rgba(44, 62, 80, 0.3);
+    /* Semi-transparent overlay */
     z-index: 1;
 }
 
 /* --- Main Content --- */
 main {
-    padding: var(--spacing-large) 0; /* Padding top and bottom */
+    padding: var(--spacing-large) 0;
+    /* Padding top and bottom */
 }
 
 /* Intro Section */
@@ -236,70 +297,78 @@ main {
 /* Product Grid */
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
-    gap: var(--spacing-medium); /* Gap between cards */
-    padding: 0 var(--spacing-medium); /* Padding for the grid container */
-    width: 100%; /* FIX: Ensure grid takes full width inside its flex parent */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    /* Responsive grid */
+    gap: var(--spacing-medium);
+    /* Gap between cards */
+    padding: 0 var(--spacing-medium);
+    /* Padding for the grid container */
+    width: 100%;
+    /* FIX: Ensure grid takes full width inside its flex parent */
 }
 
 /* Product Cards */
 .tarjeta {
     background-color: var(--light-text);
     border: 1px solid var(--border-color);
-    border-radius: 8px; /* Rounded corners */
-    overflow: hidden; /* Clip content */
+    border-radius: 8px;
+    /* Rounded corners */
+    overflow: hidden;
+    /* Clip content */
     display: flex;
-    flex-direction: column; /* Stack image and content */
+    flex-direction: column;
+    /* Stack image and content */
     transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .tarjeta:hover {
-    transform: translateY(-5px); /* Lift card on hover */
+    transform: translateY(-5px);
+    /* Lift card on hover */
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
 .tarjeta-imagen-link {
-    display: block; /* Make link a block element */
-    position: relative; /* For placeholder */
+    display: block;
+    /* Make link a block element */
+    position: relative;
+    /* For placeholder */
 }
 
 .tarjeta-imagen {
     width: 100%;
-    height: 220px; /* Fixed height for images */
-    background-size: cover; /* Cover the area */
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color: var(--light-bg); /* Fallback background */
-    position: relative; /* For placeholder text */
+    height: 220px;
+    /* Fixed height for images */
+    background-color: var(--light-bg);
+    /* Fallback background */
+    position: relative;
+    /* For any overlays if needed */
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+    /* Ensure images don't overflow */
 }
 
-/* Placeholder text for images */
-.imagen-placeholder {
-    position: absolute;
-    color: var(--dark-text);
-    font-size: 0.9rem;
-    opacity: 0.15;
-    text-align: center;
-    padding: var(--spacing-small);
+.tarjeta-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: go;
+    /* Same effect as background-size: cover */
+    object-position: center;
+    transition: transform var(--transition-speed) ease;
 }
 
-/* Specific background images for cards */
-.tar1 { background-image: url(imagenes/Chufas2.jpg); }
-.tar2 { background-image: url(imagenes/Boilies2.jpg); }
-.tar3 { background-image: url(imagenes/popup.jpg); } /* Assuming this exists */
-.tar4 { background-image: url(imagenes/liquidos.jpg); }
-.tar5 { background-image: url(imagenes/LiqDipsopt.jpg); }
-.tar6 { background-image: url(imagenes/Popups4.jpg); }
-.tar7 { background-image: url(imagenes/Boilies.jpg); }
+.tarjeta-imagen img:hover {
+    transform: scale(1.05);
+    /* Subtle zoom on hover */
+}
 
 /* Card Content */
 .tarjeta-contenido {
     padding: var(--spacing-medium);
-    flex-grow: 1; /* Allow content to fill space */
+    flex-grow: 1;
+    /* Allow content to fill space */
     display: flex;
     flex-direction: column;
 }
@@ -313,7 +382,8 @@ main {
 
 .tarjeta-contenido p {
     margin-bottom: var(--spacing-medium);
-    flex-grow: 1; /* Push button to bottom */
+    flex-grow: 1;
+    /* Push button to bottom */
     font-size: 0.95rem;
     line-height: 1.5;
 }
@@ -328,8 +398,10 @@ main {
     text-align: center;
     font-weight: 700;
     transition: background-color var(--transition-speed) ease;
-    margin-top: auto; /* Stick to bottom */
-    align-self: flex-start; /* Align button left */
+    margin-top: auto;
+    /* Stick to bottom */
+    align-self: flex-start;
+    /* Align button left */
 }
 
 .tarjeta-boton:hover {
@@ -339,26 +411,35 @@ main {
 
 /* List styling inside cards */
 .listaE {
-    list-style: none; /* Remove default list style */
-    padding-left: 0; /* Remove default padding */
+    list-style: none;
+    /* Remove default list style */
+    padding-left: 0;
+    /* Remove default padding */
     margin-top: var(--spacing-small);
 }
 
 .listaE li {
     margin-bottom: var(--spacing-small);
-    border: none; /* Remove old border */
-    padding: 0; /* Remove old padding */
+    border: none;
+    /* Remove old border */
+    padding: 0;
+    /* Remove old padding */
 }
 
 .listaE li a {
     color: var(--dark-text);
-    font-weight: normal; /* Regular weight for list items */
+    font-weight: normal;
+    /* Regular weight for list items */
     font-size: 0.95rem;
     transition: color var(--transition-speed) ease;
-    display: block; /* Make link fill width */
-    padding: 4px 0; /* Add some padding */
+    display: block;
+    /* Make link fill width */
+    padding: 4px 0;
+    /* Add some padding */
 }
-.listaE li a::before { /* Add a subtle bullet point */
+
+.listaE li a::before {
+    /* Add a subtle bullet point */
     content: '› ';
     color: var(--secondary-color);
     margin-right: 5px;
@@ -371,11 +452,13 @@ main {
 
 /* --- Footer --- */
 footer {
-    background-color: var(--primary-color, #2c3e50); /* Fallback color */
+    background-color: var(--primary-color, #2c3e50);
+    /* Fallback color */
     color: var(--light-bg, #ecf0f1);
     padding: var(--spacing-large, 32px) 0;
     margin-top: var(--spacing-large, 32px);
-    font-size: 0.95rem; /* Base font size for footer */
+    font-size: 0.95rem;
+    /* Base font size for footer */
 }
 
 .foot-container {
@@ -383,14 +466,17 @@ footer {
     margin: 0 auto;
     padding: 0 var(--spacing-medium, 16px);
     display: flex;
-    flex-direction: column; /* Mobile-first: stack columns */
+    flex-direction: column;
+    /* Mobile-first: stack columns */
     gap: var(--spacing-medium, 16px);
 }
 
 .footer-column {
-    flex: 1; /* Allow columns to grow */
+    flex: 1;
+    /* Allow columns to grow */
     padding: var(--spacing-small, 8px);
-    text-align: center; /* Center text in columns for mobile */
+    text-align: center;
+    /* Center text in columns for mobile */
 }
 
 .footer-column h4 {
@@ -401,7 +487,8 @@ footer {
     padding-bottom: var(--spacing-small, 8px);
 }
 
-.footer-column h4::after { /* Underline effect for headings */
+.footer-column h4::after {
+    /* Underline effect for headings */
     content: '';
     position: absolute;
     left: 50%;
@@ -413,8 +500,10 @@ footer {
 }
 
 .footer-about .logo-foot {
-    max-width: 150px; /* Slightly smaller logo */
-    margin: 0 auto var(--spacing-medium, 16px) auto; /* Center logo */
+    max-width: 150px;
+    /* Slightly smaller logo */
+    margin: 0 auto var(--spacing-medium, 16px) auto;
+    /* Center logo */
     display: block;
 }
 
@@ -442,7 +531,8 @@ footer {
 .footer-links ul li a:hover,
 .footer-links ul li a:focus {
     color: var(--secondary-color, #e74c3c);
-    padding-left: 4px; /* Slight indent on hover */
+    padding-left: 4px;
+    /* Slight indent on hover */
 }
 
 .footer-links ul li a:focus {
@@ -469,28 +559,36 @@ footer {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: var(--spacing-medium, 16px); /* Increased gap for better touch targets */
+    gap: var(--spacing-medium, 16px);
+    /* Increased gap for better touch targets */
     margin-top: var(--spacing-medium, 16px);
 }
 
 .scl {
     display: inline-flex;
     align-items: center;
-    justify-content: safe center;    
-    height: 50px; /* Standardized size */
+    justify-content: safe center;
+    height: 50px;
+    /* Standardized size */
     width: 50px;
-    background-color: rgba(255, 255, 255, 0.15); /* Slightly more visible background */
+    background-color: rgba(255, 255, 255, 0.15);
+    /* Slightly more visible background */
     border-radius: 50%;
     color: var(--light-text, #ffffff);
-    font-size: 1.1rem; /* Adjusted icon size */
+    font-size: 1.1rem;
+    /* Adjusted icon size */
     transition: background-color var(--transition-speed, 0.3s) ease, transform var(--transition-speed, 0.3s) ease, color var(--transition-speed, 0.3s) ease;
 }
 
-.scl:hover, .scl:focus { /* Added focus state for accessibility */
+.scl:hover,
+.scl:focus {
+    /* Added focus state for accessibility */
     background-color: var(--secondary-color, #e74c3c);
     color: var(--light-text, #ffffff);
-    transform: translateY(-2px) scale(1.05); /* More subtle lift and scale */
-    outline: 2px solid var(--secondary-color, #e74c3c); /* Explicit focus outline */
+    transform: translateY(-2px) scale(1.05);
+    /* More subtle lift and scale */
+    outline: 2px solid var(--secondary-color, #e74c3c);
+    /* Explicit focus outline */
     outline-offset: 1px;
 }
 
@@ -501,49 +599,63 @@ footer {
 /* Desktop styles - apply when screen width is 769px or more */
 @media screen and (min-width: 769px) {
     .foot-container {
-        flex-direction: row; /* Arrange columns side-by-side */
+        flex-direction: row;
+        /* Arrange columns side-by-side */
         justify-content: space-between;
-        align-items: flex-start; /* Align items to the top of each column */
-        text-align: left; /* Align text to the left for desktop */
+        align-items: flex-start;
+        /* Align items to the top of each column */
+        text-align: left;
+        /* Align text to the left for desktop */
     }
 
     .footer-column {
-        text-align: left; /* Override mobile center alignment */
-        min-width: 200px; /* Ensure columns have some minimum width */
+        text-align: left;
+        /* Override mobile center alignment */
+        min-width: 200px;
+        /* Ensure columns have some minimum width */
     }
 
     .footer-column.footer-about {
-        flex-basis: 30%; /* Example: give more space to about section if needed */
+        flex-basis: 30%;
+        /* Example: give more space to about section if needed */
     }
+
     .footer-column.footer-links {
         flex-basis: 25%;
     }
+
     .footer-column.footer-contact {
         flex-basis: 40%;
     }
 
     .footer-about .logo-foot {
-        margin-left: 0; /* Align logo to left */
+        margin-left: 0;
+        /* Align logo to left */
     }
 
-    .footer-column h4::after { /* Adjust underline for left alignment */
+    .footer-column h4::after {
+        /* Adjust underline for left alignment */
         left: 0;
         transform: translateX(0);
     }
 
     .redes-sociales {
-        justify-content: flex-start; /* Align icons to the left */
+        justify-content: flex-start;
+        /* Align icons to the left */
     }
 }
 
 /* Tablet styles - specific adjustments if needed between mobile and desktop */
 @media screen and (min-width: 481px) and (max-width: 768px) {
     .foot-container {
-        gap: var(--spacing-large, 32px); /* Larger gap for tablets */
+        gap: var(--spacing-large, 32px);
+        /* Larger gap for tablets */
     }
+
     .footer-column h4 {
         font-size: 1.2rem;
     }
+
     /* Example: stack two columns then one, or keep stacked if design prefers */
     /* For now, it inherits mobile stacking or desktop side-by-side based on width */
     /* If we want 2-1 stacking:
@@ -563,48 +675,60 @@ footer {
 /* --- Responsive Design --- */
 @media screen and (max-width: 768px) {
     html {
-        font-size: 15px; /* Slightly smaller base font on smaller screens */
+        font-size: 15px;
+        /* Slightly smaller base font on smaller screens */
     }
 
     .nav {
-        justify-content: space-around; /* Space out items more */
+        justify-content: space-around;
+        /* Space out items more */
     }
 
     .nav li a {
-        padding: var(--spacing-medium) var(--spacing-small); /* Reduce padding */
+        padding: var(--spacing-medium) var(--spacing-small);
+        /* Reduce padding */
         font-size: 0.9rem;
     }
 
     /* Hide text labels on mobile nav if desired */
     .nav-text {
-       /* display: none; */ /* Uncomment to hide text */
+        /* display: none; */
+        /* Uncomment to hide text */
     }
-     .nav li a i {
-        margin-right: 0; /* Remove margin if text is hidden */
+
+    .nav li a i {
+        margin-right: 0;
+        /* Remove margin if text is hidden */
     }
 
     /* Adjust dropdown positioning if needed */
     .nav ul {
         min-width: 180px;
     }
+
     .nav ul ul {
         /* Consider making submenus appear below instead of right */
         left: 0;
         top: 100%;
         border-radius: 0 0 4px 4px;
     }
-     .nav ul li:hover > ul {
+
+    .nav ul li:hover>ul {
         /* Adjust display logic if needed for touch */
-     }
-     .sub-arrow {
+    }
+
+    .sub-arrow {
         /* Adjust arrow display if needed */
-     }
+    }
 
 
     .hero-section {
-        height: 250px; /* Smaller hero */
-        margin-top: 55px; /* Adjust based on mobile nav height */
-        background-size: contain; /* Ensure logo fits */
+        height: 250px;
+        /* Smaller hero */
+        margin-top: 55px;
+        /* Adjust based on mobile nav height */
+        background-size: contain;
+        /* Ensure logo fits */
     }
 
     .intro-section h2 {
@@ -612,7 +736,8 @@ footer {
     }
 
     .product-grid {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Adjust min card width */
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        /* Adjust min card width */
         gap: var(--spacing-small);
         padding: 0 var(--spacing-small);
     }
@@ -642,26 +767,34 @@ footer {
 }
 
 @media screen and (max-width: 480px) {
-     html {
+    html {
         font-size: 14px;
     }
+
     .hero-section {
         height: 200px;
     }
-     .intro-section h2 {
+
+    .intro-section h2 {
         font-size: 1.6rem;
     }
+
     .intro-section p {
         font-size: 1rem;
     }
-     .product-grid {
-        grid-template-columns: 1fr; /* Single column layout */
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        /* Single column layout */
     }
+
     .nav {
         /* Consider implementing a mobile menu (hamburger icon) for very small screens */
         /* This requires JavaScript */
-        flex-wrap: wrap; /* Allow nav items to wrap if too many */
+        flex-wrap: wrap;
+        /* Allow nav items to wrap if too many */
     }
+
     .nav li a {
         font-size: 0.85rem;
         padding: 10px 8px;
@@ -676,11 +809,11 @@ footer {
     display: grid;
     grid-gap: 20px;
     grid-template-areas: "header header header"
-                         "contenido contenido contenido"
-                         "footer footer footer";
+        "contenido contenido contenido"
+        "footer footer footer";
 }
 
-main{
+main {
     grid-area: contenido;
     display: flex;
     flex-wrap: wrap;
@@ -688,17 +821,20 @@ main{
     margin: 0 auto;
     text-align: justify;
 }
-main>.contenido>h1{
+
+main>.contenido>h1 {
     margin: 50px 0px 5px 0px;
     text-align: center;
     font-variant: small-caps;
 
 }
-main>.contenido>div>img{
+
+main>.contenido>div>img {
     float: left;
     margin: 0px 0px 0px 0px;
 }
-main>.contenido>div>p{
+
+main>.contenido>div>p {
     font-size: 20px;
     text-align: justify;
     padding: 10px 10px;
@@ -706,80 +842,109 @@ main>.contenido>div>p{
 
 .aromas {
     /* Otros estilos que tenías para la lista .aromas */
-    display: flex; /* Convierte la lista en un contenedor flexbox */
-    flex-wrap: wrap; /* Permite que los elementos se envuelvan a la siguiente línea si no hay suficiente espacio */
-    justify-content: center; /* Centra los elementos horizontalmente dentro del contenedor */
-    padding-left: 0; /* Elimina el padding por defecto de la lista, si es necesario */
-    margin-left: auto;  /* Añadido para centrar la lista en algunos diseños */
-    margin-right: auto; /* Añadido para centrar la lista en algunos diseños */
-    max-width: fit-content; /* Limita el ancho de la lista al contenido */
+    display: flex;
+    /* Convierte la lista en un contenedor flexbox */
+    flex-wrap: wrap;
+    /* Permite que los elementos se envuelvan a la siguiente línea si no hay suficiente espacio */
+    justify-content: center;
+    /* Centra los elementos horizontalmente dentro del contenedor */
+    padding-left: 0;
+    /* Elimina el padding por defecto de la lista, si es necesario */
+    margin-left: auto;
+    /* Añadido para centrar la lista en algunos diseños */
+    margin-right: auto;
+    /* Añadido para centrar la lista en algunos diseños */
+    max-width: fit-content;
+    /* Limita el ancho de la lista al contenido */
 }
 
 .aromas li {
     /* Otros estilos que tenías para los li, como border, padding, etc. */
-    cursor: pointer; /* Cambia el cursor a una mano para indicar que es clickable */
-    transition: transform 0.3s ease-in-out; /* Agrega una transición suave para el efecto de escala */
-    border: none; /* Elimina el borde por defecto de la imagen */
-    border-radius: 5px; /* Redondea las esquinas, si deseas un estilo de botón redondeado */
-    margin: 10px; /* Añade un margen alrededor de cada elemento de la lista */
-    box-shadow: 6px 6px 6px 0px rgba(0, 0, 0, 0.6); /* Añade una sombra suave para dar profundidad */
+    cursor: pointer;
+    /* Cambia el cursor a una mano para indicar que es clickable */
+    transition: transform 0.3s ease-in-out;
+    /* Agrega una transición suave para el efecto de escala */
+    border: none;
+    /* Elimina el borde por defecto de la imagen */
+    border-radius: 5px;
+    /* Redondea las esquinas, si deseas un estilo de botón redondeado */
+    margin: 10px;
+    /* Añade un margen alrededor de cada elemento de la lista */
+    box-shadow: 6px 6px 6px 0px rgba(0, 0, 0, 0.6);
+    /* Añade una sombra suave para dar profundidad */
 }
+
 .aromas li img {
     max-width: 200px;
-    border-radius: 5px; /* Asegura que la imagen también tenga las esquinas redondeadas */
-    display: block; /* Elimina el espacio extra debajo de la imagen */
-    width: 100%; /* Asegura que la imagen se ajuste al ancho del li */
-    height: auto; /* Mantiene la proporción de la imagen */
+    border-radius: 5px;
+    /* Asegura que la imagen también tenga las esquinas redondeadas */
+    display: block;
+    /* Elimina el espacio extra debajo de la imagen */
+    width: 100%;
+    /* Asegura que la imagen se ajuste al ancho del li */
+    height: auto;
+    /* Mantiene la proporción de la imagen */
 }
 
 
 .aromas li:hover {
-    transform: scale(1.1); /* Agranda la imagen ligeramente al pasar el mouse */
-    box-shadow: 6px 6px 6px 0px rgba(0, 0, 0, 0.6); /* Aumenta la sombra al hacer hover */
+    transform: scale(1.1);
+    /* Agranda la imagen ligeramente al pasar el mouse */
+    box-shadow: 6px 6px 6px 0px rgba(0, 0, 0, 0.6);
+    /* Aumenta la sombra al hacer hover */
 }
 
-i{
+i {
     padding-right: 20px;
     padding-left: 10px;
     margin: 0px 10px 0px 10px;
     text-decoration: none;
     color: #fff;
-   }
+}
 
 @keyframes aaa {
-    0%{
+    0% {
         top: -110%;
         left: 90%;
-        }50%{
-            top: 10%;
-            left: -30%;
+    }
 
-            }100%{
-                top: -10%;
-                left: -10%;
-            }
+    50% {
+        top: 10%;
+        left: -30%;
+
+    }
+
+    100% {
+        top: -10%;
+        left: -10%;
+    }
 }
 
 
 @media screen and (max-width: 620px) {
 
-    main>.contenido>div>img{
-    margin: 0px 0px 0px 0px;
-    width: 100%;
+    main>.contenido>div>img {
+        margin: 0px 0px 0px 0px;
+        width: 100%;
     }
-    .contenido > div p{   margin: 0px 15px 0px 15px;    }
 
-    .nav li a{
-    padding:10px 10px;
-    font-size: 0.9em;
+    .contenido>div p {
+        margin: 0px 15px 0px 15px;
     }
-    .nav li ul li ul{
-    right: -250px;
-    top: 0px;
-    float: left;
-    text-align: left;
+
+    .nav li a {
+        padding: 10px 10px;
+        font-size: 0.9em;
     }
-    .foot-container{
+
+    .nav li ul li ul {
+        right: -250px;
+        top: 0px;
+        float: left;
+        text-align: left;
+    }
+
+    .foot-container {
         padding: 15px 0px;
     }
 }

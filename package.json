@@ -1,0 +1,15 @@
+{
+  "name": "royal-baits-catalog",
+  "version": "1.0.0",
+  "description": "Generador de PDF para catálogo Royal Baits",
+  "main": "generate-pdf.js",
+  "scripts": {
+    "generate-pdf": "node generate-pdf.js",
+    "install-deps": "npm install puppeteer"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "author": "Royal Baits",
+  "license": "MIT"
+}

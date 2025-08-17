@@ -1,3 +1,27 @@
 User-agent: *
 Allow: /
+
+# Sitemap
 Sitemap: https://royalbaits.es/sitemap.xml
+
+# Crawl-delay para ser respetuoso con el servidor
+Crawl-delay: 1
+
+# Permitir acceso a recursos importantes
+Allow: /imagenes/
+Allow: /CSS/
+Allow: /js/
+
+# Bloquear archivos innecesarios
+Disallow: /imagenes out/
+Disallow: /*.log$
+Disallow: /*.tmp$
+Disallow: /*.bak$
+
+# Permitir acceso a páginas principales
+Allow: /index.html
+Allow: /chufajumbo.html
+Allow: /Boilies.html
+Allow: /popup.html
+Allow: /Liquidos.html
+Allow: /Distribuidores.html

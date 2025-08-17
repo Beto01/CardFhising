@@ -1,162 +1,238 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="description" content= "Boilies, pellets, chufas o grano, los cebos de pesca Royal Baits están fabricados con los mejores ingredientes para carpFishing." />
-    <meta name="robots" content= "index, follow">
-    <link rel="shortcut icon" type="image/x-icon" href="imagenes/favicon.ico" />
-    <link href="EstilosFishs.css" rel="stylesheet" type="text/css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Royal Baits - Especialistas en cebos premium para carpfishing. Boilies, chufas, pop ups y líquidos de máxima calidad. Distribuidores autorizados en España.">
+  <meta name="keywords" content="carpfishing, boilies, chufas, pop ups, cebos pesca, Royal Baits, carpfishing España">
+  <meta name="author" content="Royal Baits">
+  <meta name="robots" content="index, follow">
 
-    <title>Royal Baits CarpFishing</title>
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://royalbaits.es/">
+  <meta property="og:title" content="Royal Baits - Cebos Premium para Carpfishing">
+  <meta property="og:description"
+    content="Especialistas en cebos premium para carpfishing. Boilies, chufas, pop ups y líquidos de máxima calidad.">
+  <meta property="og:image" content="https://royalbaits.es/imagenes/Logo2.jpg">
+  <meta property="og:site_name" content="Royal Baits">
+  <meta property="og:locale" content="es_ES">
 
-        <script type="application/ld+json">
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://royalbaits.es/">
+  <meta property="twitter:title" content="Royal Baits - Cebos Premium para Carpfishing">
+  <meta property="twitter:description"
+    content="Especialistas en cebos premium para carpfishing. Boilies, chufas, pop ups y líquidos de máxima calidad.">
+  <meta property="twitter:image" content="https://royalbaits.es/imagenes/Logo2.jpg">
+
+  <title>Royal Baits - Cebos Premium para Carpfishing | Boilies, Chufas, Pop Ups</title>
+
+  <!-- Schema.org Organization -->
+  <script type="application/ld+json">
     {
-      "@context": "https://schema.org/",
-      "@type": "LocalBusiness",
-      "name": "RoyalBaits",
-      "founder":"Pedro Alfonso",
-      "telephone":"+34667634122",
-      "email": "info@royalbaits.es",
-      "image": [
-        "http://royalbaits.es/imagenes/Logo2.png", // Assuming Logo2.png exists
-        "http://royalbaits.es/imagenes/Chufas.jpg",
-        "http://royalbaits.es/imagenes/GranoPVA.jpg"
-       ],
-       "priceRange": "€€€",
-       "address": {
-         "@type": "PostalAddress",
-         "streetAddress": "",
-         "addressLocality": "Don Benito",
-         "addressRegion": "Badajoz",
-         "postalCode": "06400",
-         "addressCountry": "es"
-          }
+        "@context": "https://schema.org/",
+        "@type": "Organization",
+        "name": "Royal Baits",
+        "url": "https://royalbaits.es",
+        "logo": "https://royalbaits.es/imagenes/Logo2.jpg",
+        "description": "Especialistas en cebos premium para carpfishing. Boilies, chufas, pop ups y líquidos de máxima calidad.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "ES"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "availableLanguage": ["Spanish"]
+        },
+        "sameAs": [
+            "https://www.facebook.com/royalbaits",
+            "https://www.instagram.com/royalbaits"
+        ]
     }
     </script>
 
-<link rel="canonical" href="https://royalbaits.es/" />
+  <!-- Schema.org WebSite -->
+  <script type="application/ld+json">
+    {
+        "@context": "https://schema.org/",
+        "@type": "WebSite",
+        "name": "Royal Baits",
+        "url": "https://royalbaits.es",
+        "description": "Especialistas en cebos premium para carpfishing",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://royalbaits.es/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+  <link rel="shortcut icon" type="image/x-icon" href="imagenes/favicon.ico" />
+  <link href="EstilosFishs.css" rel="stylesheet" type="text/css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css">
+
+  <link rel="canonical" href="https://royalbaits.es/" />
 </head>
+
 <body>
-    <div class="site-container"> <header>
-        
-             <nav class="main-nav">
-              <ul class="nav">
-                <li><a href="index.html" class="home"><i class="fas fa-home"></i><span class="nav-text"> Inicio</span></a></li>
-                <li><a href="chufajumbo.html">Chufas</a></li>
-                <li><a href="Boilies.html">Boilies</a></li>
-                <li><a href="popup.html">Pop Up</a></li>
-                <li><a href="Liquidos.html">Líquidos</a></li>                
-                <li><a href="Distribuidores.html" class="distri"><i class="fas fa-map-marker-alt"></i><span class="nav-text"> Puntos de venta</span></a></li>
-              </ul>
-            </nav>
+  <div class="site-container">
+    <header>
 
-            <section class="hero-section">
-                 <div class="hero-overlay"></div>
-                </section>
-        </header>
-
-        <main>
-            <section class="intro-section">
-                <h2>Bienvenido a Royal Baits</h2>
-                <p>Bienvenido a nuestra web. Aquí encontrarás toda la información sobre nuestros cebos de alta calidad para carpfishing. Nuestro principal objetivo es ofrecerte los mejores boilies, chufas, popup, liquidos y atrayentes fabricados con ingredientes seleccionados y cumpliendo la normativa europea. Descubre el material perfecto para tus jornadas de pesca.</p>
-            </section>
-
-            <section class="product-grid">
-
-                <article class="tarjeta"> 
-                    <a href="chufajumbo.html" class="tarjeta-imagen-link">
-                        <div class="tarjeta-imagen tar1">
-                            <span class="imagen-placeholder">[Imagen de Chufa Jumbo y XXL]</span> </div>
-                    </a>
-                    <div class="tarjeta-contenido">
-                        <h3>Chufa Jumbo y Chufa XXL</h3>
-                        <p>Envasada en botes de 250ml. Somos expertos en la fabricación de chufa. Más de 15 años pescando con chufa nos ha hecho entender cómo fabricar este cebo para sacarle el mayor provecho.</p>
-                        <a href="chufajumbo.html" class="tarjeta-boton">Ver más</a> </div>
-                </article>
-
-                <article class="tarjeta">
-                     <a href="Boilies.html" class="tarjeta-imagen-link">
-                        <div class="tarjeta-imagen tar2">
-                            <span class="imagen-placeholder">[Imagen de Boilies]</span>
-                        </div>
-                    </a>
-                    <div class="tarjeta-contenido">
-                        <h3>Boilies</h3>
-                        <p>¡Elige tu arma secreta! Dos gamas: Premium, con fórmulas exclusivas, y Soluble, para resultados rápidos. Potencia tus sesiones con boilies que realmente funcionan.</p>
-                         <a href="Boilies.html" class="tarjeta-boton">Ver más</a>
-                    </div>
-                </article>
-
-                <article class="tarjeta">
-                     <a href="popup.html" class="tarjeta-imagen-link">
-                        <div class="tarjeta-imagen tar3">
-                            <span class="imagen-placeholder">[Imagen de Pop Ups]</span>
-                        </div>
-                    </a>
-                    <div class="tarjeta-contenido">
-                        <h3>Pop Up</h3>
-                        <p>Consigue una presentación crítica y altamente visual con nuestros Pop Ups. Flotabilidad duradera y colores llamativos para tentar a las carpas más cautelosas. Ideal para montajes flotantes o equilibrados que marcan la diferencia.</p>
-                         <a href="popup.html" class="tarjeta-boton">Ver más</a>
-                    </div>
-                </article>
-
-            
-
-                <article class="tarjeta">
-                    <a href="Liquidos.html" class="tarjeta-imagen-link">                     
-                        <div class="tarjeta-imagen tar4">
-                             <span class="imagen-placeholder">[Imagen de Líquidos Dips]</span>  
-                        </div>
-                    </a>
-                    <div class="tarjeta-contenido">
-                        <h3>Líquidos</h3>
-                        <p>Intensifica el poder de atracción de tus cebos con nuestros Líquidos Dips. Fórmulas ricas y adherentes que liberan señales potentes en el agua, aumentando tus posibilidades de picada de forma significativa.</p>
-                         <a href="Liquidos.html" class="tarjeta-boton">Ver más</a>
-                    </div>
-                </article>
-                         
-
-            </section> </main>
-
-<footer>
-  <div class="foot-container">
-    <div class="footer-column footer-about">
-      <img src="imagenes/Logo2.jpg" alt="Logo Royal Baits" class="logo-foot">
-      <p class="copyright">&copy; 2025 Royal Baits CarpFishing. Todos los derechos reservados.</p>
-    </div>
-
-    <div class="footer-column footer-links">
-      <h4>Navegación</h4>
-      <nav aria-label="Footer navigation">
-        <ul>
-          <li><a href="/politica-privacidad.html">Política de Privacidad</a></li>
-          <li><a href="/terminos-uso.html">Términos de Uso</a></li>
-          <li><a href="/mapa-sitio.html">Mapa del Sitio</a></li>
-          <li><a href="Distribuidores.html">Puntos de Venta</a></li>
+      <nav class="main-nav">
+        <ul class="nav">
+          <li><a href="index.html" class="home"><i class="fas fa-home"></i><span class="nav-text"> Inicio</span></a>
+          </li>
+          <li><a href="chufajumbo.html">Chufas</a></li>
+          <li><a href="Boilies.html">Boilies</a></li>
+          <li><a href="popup.html">Pop Up</a></li>
+          <li><a href="Liquidos.html">Líquidos</a></li>
+          <li><a href="Distribuidores.html" class="distri"><i class="fas fa-map-marker-alt"></i><span class="nav-text">
+                Puntos de venta</span></a></li>
         </ul>
       </nav>
-    </div>
 
-    <div class="footer-column footer-contact">
-      <h4>Contacto y Redes</h4>
-      <address>
-        <p>¿Interesado en distribuir nuestros productos? <a href="mailto:info@royalbaits.es">Contáctanos</a>.</p>
-        <!-- <p>Teléfono: <a href="tel:+34667634122">+34 667 634 122</a></p> -->
-      </address>
-      <div class="redes-sociales">
-        <a href="mailto:info@royalbaits.es" class="scl correo" aria-label="Enviar correo electrónico a Royal Baits"><i class="fas fa-envelope"></i></a>
-        <a href="https://api.whatsapp.com/send?phone=+34667634122" target="_blank" rel="noopener noreferrer" class="scl wasap" aria-label="Contactar con Royal Baits por WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        <a href="https://www.facebook.com/royalbaitsceboscarpfishing" target="_blank" rel="noopener noreferrer" class="scl feisbuk" aria-label="Visitar la página de Facebook de Royal Baits"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.youtube.com/channel/UCS57XUfAi-kUEKa8uuDnQ1A/featured" target="_blank" rel="noopener noreferrer" class="scl yutub" aria-label="Visitar el canal de Youtube de Royal Baits"><i class="fab fa-youtube"></i></a>
-        <a href="https://www.instagram.com/royalbaitsoficial/" target="_blank" rel="noopener noreferrer" class="scl insta" aria-label="Visitar el perfil de Instagram de Royal Baits"><i class="fab fa-instagram"></i></a>
+      <section class="hero-section">
+        <div class="hero-overlay"></div>
+      </section>
+    </header>
+
+    <main>
+      <section class="intro-section">
+        <h2>Bienvenido a Royal Baits</h2>
+        <p>Bienvenido a nuestra web. Aquí encontrarás toda la información sobre nuestros cebos de alta calidad para
+          carpfishing. Nuestro principal objetivo es ofrecerte los mejores boilies, chufas, popup, liquidos y atrayentes
+          fabricados con ingredientes seleccionados y cumpliendo la normativa europea. Descubre el material perfecto
+          para tus jornadas de pesca.</p>
+      </section>
+
+      <section class="product-grid">
+
+        <article class="tarjeta">
+          <a href="chufajumbo.html" class="tarjeta-imagen-link">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/Chufas2.jpg" alt="Chufa Jumbo y XXL Royal Baits para carpfishing" loading="lazy">
+            </div>
+          </a>
+          <div class="tarjeta-contenido">
+            <h3>Chufa Jumbo y Chufa XXL</h3>
+            <p>Envasada en botes de 250ml. Somos expertos en la fabricación de chufa. Más de 15 años pescando con chufa
+              nos ha hecho entender cómo fabricar este cebo para sacarle el mayor provecho.</p>
+            <a href="chufajumbo.html" class="tarjeta-boton">Ver más</a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <a href="Boilies.html" class="tarjeta-imagen-link">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/Boilies2.jpg" alt="Boilies Royal Baits gama Premium y Soluble" loading="lazy">
+            </div>
+          </a>
+          <div class="tarjeta-contenido">
+            <h3>Boilies</h3>
+            <p>¡Elige tu arma secreta! Dos gamas: Premium, con fórmulas exclusivas, y Soluble, para resultados rápidos.
+              Potencia tus sesiones con boilies que realmente funcionan.</p>
+            <a href="Boilies.html" class="tarjeta-boton">Ver más</a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <a href="popup.html" class="tarjeta-imagen-link">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/popup.jpg" alt="Pop Ups Royal Baits flotantes para carpfishing" loading="lazy">
+            </div>
+          </a>
+          <div class="tarjeta-contenido">
+            <h3>Pop Up</h3>
+            <p>Consigue una presentación crítica y altamente visual con nuestros Pop Ups. Flotabilidad duradera y
+              colores llamativos para tentar a las carpas más cautelosas. Ideal para montajes flotantes o equilibrados
+              que marcan la diferencia.</p>
+            <a href="popup.html" class="tarjeta-boton">Ver más</a>
+          </div>
+        </article>
+
+
+
+        <article class="tarjeta">
+          <a href="Liquidos.html" class="tarjeta-imagen-link">
+            <div class="tarjeta-imagen">
+              <img src="imagenes/liquidos.jpg" alt="Líquidos Dips Royal Baits para intensificar atracción"
+                loading="lazy">
+            </div>
+          </a>
+          <div class="tarjeta-contenido">
+            <h3>Líquidos</h3>
+            <p>Intensifica el poder de atracción de tus cebos con nuestros Líquidos Dips. Fórmulas ricas y adherentes
+              que liberan señales potentes en el agua, aumentando tus posibilidades de picada de forma significativa.
+            </p>
+            <a href="Liquidos.html" class="tarjeta-boton">Ver más</a>
+          </div>
+        </article>
+
+
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot-container">
+        <div class="footer-column footer-about">
+          <img src="imagenes/Logo2.jpg" alt="Logo Royal Baits" class="logo-foot">
+          <p class="copyright">&copy; 2025 Royal Baits CarpFishing. Todos los derechos reservados.</p>
+        </div>
+
+        <div class="footer-column footer-links">
+          <h4>Navegación</h4>
+          <nav aria-label="Footer navigation">
+            <ul>
+              <li><a href="/politica-privacidad.html">Política de Privacidad</a></li>
+              <li><a href="/terminos-uso.html">Términos de Uso</a></li>
+              <li><a href="/mapa-sitio.html">Mapa del Sitio</a></li>
+              <li><a href="Distribuidores.html">Puntos de Venta</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-column footer-contact">
+          <h4>Contacto y Redes</h4>
+          <address>
+            <p>¿Interesado en distribuir nuestros productos? <a href="mailto:info@royalbaits.es">Contáctanos</a>.</p>
+            <!-- <p>Teléfono: <a href="tel:+34667634122">+34 667 634 122</a></p> -->
+          </address>
+          <div class="redes-sociales">
+            <a href="mailto:info@royalbaits.es" class="scl correo"
+              aria-label="Enviar correo electrónico a Royal Baits"><i class="fas fa-envelope"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=+34667634122" target="_blank" rel="noopener noreferrer"
+              class="scl wasap" aria-label="Contactar con Royal Baits por WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/royalbaitsceboscarpfishing" target="_blank" rel="noopener noreferrer"
+              class="scl feisbuk" aria-label="Visitar la página de Facebook de Royal Baits"><i
+                class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/channel/UCS57XUfAi-kUEKa8uuDnQ1A/featured" target="_blank"
+              rel="noopener noreferrer" class="scl yutub" aria-label="Visitar el canal de Youtube de Royal Baits"><i
+                class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/royalbaitsoficial/" target="_blank" rel="noopener noreferrer"
+              class="scl insta" aria-label="Visitar el perfil de Instagram de Royal Baits"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
       </div>
-    </div>
+      <a href="https://www.iubenda.com/privacy-policy/70119865"
+        class="iubenda-black iubenda-noiframe iubenda-embed iubenda-noiframe " title="Política de Privacidad ">Política
+        de Privacidad</a>
+      <script
+        type="text/javascript">(function (w, d) { var loader = function () { var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src = "https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s, tag); }; if (w.addEventListener) { w.addEventListener("load", loader, false); } else if (w.attachEvent) { w.attachEvent("onload", loader); } else { w.onload = loader; } })(window, document);</script>
+      <a href="https://www.iubenda.com/privacy-policy/70119865/cookie-policy"
+        class="iubenda-black iubenda-noiframe iubenda-embed iubenda-noiframe " title="Política de Cookies ">Política de
+        Cookies</a>
+      <script
+        type="text/javascript">(function (w, d) { var loader = function () { var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src = "https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s, tag); }; if (w.addEventListener) { w.addEventListener("load", loader, false); } else if (w.attachEvent) { w.attachEvent("onload", loader); } else { w.onload = loader; } })(window, document);</script>
+    </footer>
   </div>
-</footer>
-    </div> </body>
+</body>
+
 </html>

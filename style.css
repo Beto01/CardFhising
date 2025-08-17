@@ -253,3 +253,11 @@ body {
         flex-direction: column; /* Apila las columnas en vertical */
     }
 }
+
+/* --- Estilos del Footer --- */
+.logo-foot {
+    width: 150px;      /* Ancho deseado para el logo */
+    height: auto;      /* Mantiene la proporción de la imagen */
+    margin-bottom: 15px; /* Espacio debajo del logo */
+}
+
